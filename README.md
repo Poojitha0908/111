@@ -1,2 +1,3 @@
-# 111
-readme.   file
+Our Brief Idea : 
+
+The Agri-Advisory Field Agent is a multi-agent AI system that assists farmers by providing timely weather forecasts, local market price updates, and crop disease guidance. The system integrates data from open APIs to generate location-specific insights and plans suitable interventions for the farmer. A summarization and translation agent then converts this information into the farmer’s preferred regional language and produces a short vernacular voice note for easy understanding. This solution helps improve agricultural decision-making, reduce crop loss, and enhance productivity for rural communities with limited digital literacy.
